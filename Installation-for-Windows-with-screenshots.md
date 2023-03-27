@@ -7,7 +7,7 @@
 
 ***
 
-### 2. Start setup of python installation.
+### 2. Start setup of **Python** installation.
 <img src=https://user-images.githubusercontent.com/14880611/211510186-70022972-54f5-421a-8cc7-660305e49ee6.png width="450" height="300">
 
 ### Make sure python.exe is added to the path by selecting the checkbox "Add python.exe to PATH". 
@@ -15,3 +15,13 @@
 ### Optional: Use customize installation to specify python location. 
 
 ***
+### 2. Start setup of **Git** installation.
+<img src=https://user-images.githubusercontent.com/14880611/227471900-b6c3fb0e-6889-498d-a914-00b03fe188bc.png width="300" height="300">
+
+<img src=https://user-images.githubusercontent.com/14880611/227472514-17c7fb8d-51fe-45c2-b040-ccdd670b0a06.png width="300" height="300">
+<br>
+**Important: Change default editor used by Git to another editor then VIM**
+<br>
+<img src=https://user-images.githubusercontent.com/14880611/227472837-504a507f-4cdd-4126-aee3-7abbc8ff60a8.png width="300" height="300">
+<img src=https://user-images.githubusercontent.com/14880611/227473449-f2a96604-ab43-4c9d-a56d-bda3dab6f586.png width="300" height="300">
+<br>
