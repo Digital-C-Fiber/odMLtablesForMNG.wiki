@@ -20,8 +20,9 @@
 
 <img src=https://user-images.githubusercontent.com/14880611/227472514-17c7fb8d-51fe-45c2-b040-ccdd670b0a06.png width="300" height="300">
 <br>
+
 **Important: Change default editor used by Git to another editor then VIM**
 <br>
-<img src=https://user-images.githubusercontent.com/14880611/227472837-504a507f-4cdd-4126-aee3-7abbc8ff60a8.png width="300" height="300">
+<img src=https://user-images.githubusercontent.com/14880611/227472837-504a507f-4cdd-4126-aee3-7abbc8ff60a8.png >
 <img src=https://user-images.githubusercontent.com/14880611/227473449-f2a96604-ab43-4c9d-a56d-bda3dab6f586.png width="300" height="300">
 <br>
